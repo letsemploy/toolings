@@ -55,7 +55,7 @@ multidict==6.7.1
     # via
     #   aiohttp
     #   yarl
-propcache==0.5.2
+propcache==0.5.4
     # via
     #   aiohttp
     #   yarl
