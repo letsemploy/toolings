@@ -16,7 +16,7 @@ anyio==4.13.0
     # via
     #   gql
     #   httpx
-attrs==26.1.0
+attrs==26.2.0
     # via aiohttp
 backoff==2.2.1
     # via gql
