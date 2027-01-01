@@ -20,7 +20,7 @@ attrs==26.1.0
     # via aiohttp
 backoff==2.2.1
     # via gql
-botocore==1.43.24
+botocore==1.45.11
     # via gql
 certifi==2026.5.20
     # via
